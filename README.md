@@ -1,2 +1,7 @@
-# demo-yacopino-inmobiliarias-suc-v-devoto
-Demo web para YACOPINO Inmobiliarias Suc. V. Devoto — diseñada por eterlab.
+# YACOPINO Inmobiliarias Suc. V. Devoto
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
